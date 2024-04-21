@@ -4,6 +4,6 @@ Welcome to the USRN-Discovery wiki!
 
 ## Resources
 
-- List of [[participating repositories|Participants]]
-- [[Survey]] of participating repositories
+- [Participating repositories](https://github.com/antleaf/USRN-Discovery/wiki/Participants)
+- [Survey](https://github.com/antleaf/USRN-Discovery/wiki/Survey) of participating repositories
 
