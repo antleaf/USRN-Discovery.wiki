@@ -8,6 +8,17 @@ where the concept of an "agency-designated" repository is to be understood in th
 
 ## Resources
 
+### Project information
+
 - [Participating repositories](https://github.com/antleaf/USRN-Discovery/wiki/Participants)
 - [Survey](https://github.com/antleaf/USRN-Discovery/wiki/Survey) of participating repositories
 
+
+
+### Technical Resources
+
+- [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)
+
+### Other
+
+- [External Resources](https://github.com/antleaf/USRN-Discovery/wiki/External-Resources)
