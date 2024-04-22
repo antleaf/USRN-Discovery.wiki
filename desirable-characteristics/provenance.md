@@ -1,0 +1,3 @@
+## Description
+
+The repository has mechanisms in place to record the origin, provenance, version control, and any other modifications to submitted digital objects and their associated metadata.
