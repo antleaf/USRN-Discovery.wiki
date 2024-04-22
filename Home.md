@@ -6,19 +6,18 @@ This wiki contains resources to support the USRN Discovery project. These resour
 
 where the concept of an "agency-designated" repository is to be understood in the context of the *[OSTP memorandum on Ensuring Free, Immediate, and Equitable Access to Federally Funded Research, August 2022](https://www.whitehouse.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-Access-Memo.pdf)*.
 
-## Resources
 
-### Project information
+
+## Toolkit
+
+The resource contained here are arranged as a "toolkit", designed to help repositories adopt a set of "desirable characteristics" identified by USRN.
+
+***[Access the Toolkit](https://github.com/antleaf/USRN-Discovery/wiki/Toolkit)***
+
+
+
+## Project information
 
 - [Participating repositories](https://github.com/antleaf/USRN-Discovery/wiki/Participants)
-- [Survey](https://github.com/antleaf/USRN-Discovery/wiki/Survey) of participating repositories
+- Results of [Survey](https://github.com/antleaf/USRN-Discovery/wiki/Survey) of participating repositories
 
-
-
-### Technical Resources
-
-- [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)
-
-### Other
-
-- [External Resources](https://github.com/antleaf/USRN-Discovery/wiki/External-Resources)

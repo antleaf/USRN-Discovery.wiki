@@ -5,3 +5,11 @@ The repository provides broad, equitable, and maximally open access to resources
 The repository’s content should be discoverable both within the repository (i.e., via a search interface) and externally (i.e., via discovery services and aggregators).
 
 The repository supports access to its content for persons with disabilities and adheres to current web accessibility standards. Provide an accessibility statement describing efforts to increase accessibility of the platform/content and how to seek help if an accessible version of a digital publication is not available.
+
+## Adoption Strategies
+
+
+
+## Useful Resources
+
+- [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)

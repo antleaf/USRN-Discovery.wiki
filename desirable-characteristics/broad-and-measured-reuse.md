@@ -5,3 +5,10 @@ The repository provides a landing page for each digital object that includes met
 The repository collects and shares usage information using a standard protocol.
 
 The repository offers an API to facilitate machine action and bulk sharing.
+
+## Adoption Strategies
+
+
+
+## Useful Resources
+
