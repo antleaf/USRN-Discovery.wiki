@@ -18,4 +18,4 @@ The repository supports access to its content for persons with disabilities and 
 
 ## Other Useful Resources
 
-- [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)
+- [Controlled Vocabularies](Controlled-Vocabularies)

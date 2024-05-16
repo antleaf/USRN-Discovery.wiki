@@ -22,5 +22,5 @@ The repository assigns a CC0 public domain license to all metadata for resources
 
 ## Other Useful Resources
 
-- [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)
+- [Controlled Vocabularies](Controlled-Vocabularies)
 

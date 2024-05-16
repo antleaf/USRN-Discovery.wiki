@@ -18,6 +18,6 @@ The resource contained here are arranged as a "toolkit", designed to help reposi
 
 ## Project information
 
-- [Participating repositories](https://github.com/antleaf/USRN-Discovery/wiki/Participants)
-- Results of [Survey](https://github.com/antleaf/USRN-Discovery/wiki/Survey) of participating repositories
+- [Participating repositories](Participants)
+- Results of [Survey](Survey) of participating repositories
 
