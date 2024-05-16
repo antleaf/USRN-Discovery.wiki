@@ -6,6 +6,10 @@ The repository’s content should be discoverable both within the repository (i.
 
 The repository supports access to its content for persons with disabilities and adheres to current web accessibility standards. Provide an accessibility statement describing efforts to increase accessibility of the platform/content and how to seek help if an accessible version of a digital publication is not available.
 
+## Adoption Strategies
+
+
+
 ## COAR Community Framework for Good Practices in Repositories
 
 | Objective          | **Essential Characteristics**                                | Desired Characteristics                                      |
