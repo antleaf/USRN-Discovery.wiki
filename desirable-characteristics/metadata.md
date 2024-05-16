@@ -10,7 +10,17 @@ The repository assigns a CC0 public domain license to all metadata for resources
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective | **Essential Characteristics** | Desired Characteristics |
+| --------- | ----------------------------- | ----------------------- |
+|           |                               |                         |
+|           |                               |                         |
+|           |                               |                         |
+
+
+
+## Other Useful Resources
 
 - [Controlled Vocabularies](https://github.com/antleaf/USRN-Discovery/wiki/Controlled-Vocabularies)
 

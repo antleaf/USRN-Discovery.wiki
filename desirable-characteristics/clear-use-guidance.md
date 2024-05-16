@@ -6,5 +6,15 @@ The repository ensures metadata records for resources include licensing informat
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective | **Essential Characteristics** | Desired Characteristics |
+| --------- | ----------------------------- | ----------------------- |
+|           |                               |                         |
+|           |                               |                         |
+|           |                               |                         |
+
+
+
+## Other Useful Resources
 

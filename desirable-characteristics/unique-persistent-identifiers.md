@@ -8,5 +8,15 @@ The repository supports PIDs for entities related to the resources, such as auth
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective | **Essential Characteristics** | Desired Characteristics |
+| --------- | ----------------------------- | ----------------------- |
+|           |                               |                         |
+|           |                               |                         |
+|           |                               |                         |
+
+
+
+## Other Useful Resources
 

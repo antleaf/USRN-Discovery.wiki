@@ -8,5 +8,15 @@ The repository has an emergency response plan in case of natural disaster, cyber
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective | **Essential Characteristics** | Desired Characteristics |
+| --------- | ----------------------------- | ----------------------- |
+|           |                               |                         |
+|           |                               |                         |
+|           |                               |                         |
+
+
+
+## Other Useful Resources
 

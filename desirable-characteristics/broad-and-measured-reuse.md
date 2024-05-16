@@ -10,5 +10,15 @@ The repository offers an API to facilitate machine action and bulk sharing.
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective          | **Essential Characteristics** | Desired Characteristics |
+| ------------------ | ----------------------------- | ----------------------- |
+| 1. Discoverability |                               |                         |
+|                    |                               |                         |
+|                    |                               |                         |
+
+
+
+## Other Useful Resources
 

@@ -8,5 +8,15 @@ The repository provides documentation of what curation and quality assurance pro
 
 
 
-## Useful Resources
+## COAR Community Framework for Good Practices in Repositories
+
+| Objective | **Essential Characteristics** | Desired Characteristics |
+| --------- | ----------------------------- | ----------------------- |
+|           |                               |                         |
+|           |                               |                         |
+|           |                               |                         |
+
+
+
+## Other Useful Resources
 
