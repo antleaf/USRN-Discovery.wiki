@@ -5,7 +5,7 @@ This "toolkit" is designed to help repositories to adopt the "desirable characte
 These are the desirable characteristics taken from the USRN document *[Desirable Characteristics of Digital Publication Repositories](https://github.com/antleaf/USRN-Discovery/tree/main/Desirable-Characteristics-of-Repositories)*. Each links to an information page describing the characteristic together with strategies for adoption of that characteristic.
 
 - [Free and Easy Discoverability and Access](Free-and-Easy-Discoverability-and-Access)
-- [Clear Use Guidance](Clear-use-Guidance)
+- [Clear Use Guidance](Clear-Use-Guidance)
 - [Preservation](Preservation)
 - [Long-term Organizational Sustainability](Long-term-Organizational-Sustainability)
 - [Unique Persistent Identifiers](Unique-Persistent-Identifiers)
