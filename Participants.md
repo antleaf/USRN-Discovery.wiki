@@ -22,3 +22,4 @@
 |                                                 |                                                         | Stanford University                         | unknown         |
 |                                                 |                                                         | University of Arizona                       | unknown         |
 | Research Exchange                               |                                                         | Washington State University                 | unknown         |
+| Digital WPI                                     | https://digital.wpi.edu                                 | Worcester Polytechnic Institute             | hyrax           |
