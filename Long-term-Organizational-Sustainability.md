@@ -10,11 +10,11 @@ The host organization funds staff to support the repository and its users and pu
 
 ## COAR Community Framework for Good Practices in Repositories
 
-| Objective | **Essential Characteristics** | Desired Characteristics |
-| --------- | ----------------------------- | ----------------------- |
-|           |                               |                         |
-|           |                               |                         |
-|           |                               |                         |
+| Objective                        | **Essential Characteristics**                                | Desired Characteristics |
+| -------------------------------- | ------------------------------------------------------------ | ----------------------- |
+| 7. Sustainability and governance | 7.1 The repository clearly indicates what organization is responsible for its management and the nature of its governance<br />7.2 The repository has a contact point to assist users and at least one staff member with the explicit responsibility of managing the services<br />7.3 The repository responds to queries within a reasonable time frame<br />7.4 The repository has a publicly available policy stating what will happen to resources if operations cease<br />7.5 The repository (or organization that manages the repository) has a long term plan for managing and funding the repository |                         |
+|                                  |                                                              |                         |
+|                                  |                                                              |                         |
 
 
 
