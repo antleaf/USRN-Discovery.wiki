@@ -2,7 +2,7 @@ This "toolkit" is designed to help repositories to adopt the "desirable characte
 
 ### Desirable characteristics
 
-These are the desirable characteristics taken from the USRN document *[Desirable Characteristics of Digital Publication Repositories](https://github.com/antleaf/USRN-Discovery/tree/main/Desirable-Characteristics-of-Repositories)*. Each links to an information page which describes the characteristic, links to corresponding characteristics from the [COAR Community Framework for Good Practices in Repositories](https://zenodo.org/records/7108101), and outlines strategies for adoption of that characteristic.
+These are the desirable characteristics taken from the USRN document *[Desirable Characteristics of Digital Publication Repositories](https://github.com/antleaf/USRN-Discovery/tree/main/Desirable-Characteristics-of-Repositories)*. Each links to an information page which describes the characteristic, links to corresponding characteristics from the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101), and outlines strategies for adoption of that characteristic.
 
 - [Free and Easy Discoverability and Access](Free-and-Easy-Discoverability-and-Access)
 - [Clear Use Guidance](Clear-Use-Guidance)
