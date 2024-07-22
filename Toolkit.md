@@ -8,7 +8,7 @@ A subset of the desirable characteristics are the focus of this toolkit - these 
 
 #### Characteristics in focus for USRN Discovery
 
-(these have adoption strategies developed by the USRN Discovery project team)
+(these have adoption strategies developed by the USRN Discovery project team) ==coming soon==
 
 - [Free and Easy Discoverability and Access](Free-and-Easy-Discoverability-and-Access)
 - [Clear Use Guidance](Clear-Use-Guidance)
