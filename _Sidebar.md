@@ -7,4 +7,4 @@
     - [Metadata](Metadata)
     - [Broad and Measured Reuse](Broad-and-Measured-Reuse)
     - [Common Format](Common-Format)
-
+- [Participating repositories](Participants)
