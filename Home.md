@@ -9,7 +9,7 @@ where the concept of an "agency-designated" repository is to be understood in th
 
 ## Toolkit
 
-The resource contained here are arranged as a "toolkit", designed to help repositories adopt a set of "desirable characteristics" identified by USRN.
+Most of the resources contained here are arranged as a "toolkit", designed to help repositories adopt a set of "desirable characteristics" identified by USRN.
 
 ***[Access the Toolkit](Toolkit)***
 
