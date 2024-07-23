@@ -8,10 +8,16 @@ The repository supports access to its content for persons with disabilities and 
 
 ## USRN Adoption Strategies
 
-Open-access to resources is a core feature of USRN repositories. This implies that resources are *freely* and *easily* discovered and accessed. There are several aspects to this:
+Open-access to resources is a core feature of USRN repositories. This implies that resources are *freely* and *easily* discovered and accessed.
 
-1. **Network access:** All modern repository systems are Web-based, so access to repository resources from the wider internet should be straightforward. It should be possible to access repository resources, in most cases, without needing to establish particular credentials or authorisation. Resources should be able to be accessed by human users and machines alike (which is normally the case with Web systems)
-2. 
+* **Use established, purpose-built, open-source repository software:** By using one of the established repository platforms you can quickly ensure that many of these desirable characteristics are satisfied - either immediately, or with a little configuration. Some features which are generally available in established repository software:
+  * Ability to be hosted on the Web, ensuring that access (by human users and software processes) to repository resources from the wider internet is straightforward.
+  * Search and "browsing" interfaces for human users
+  * Management of, and access to, metadata records (both human and machine-readable) for resources. At a minimum, any repository system will support basic Dublin Core metadata, but the great majority will be extensible and capable of supporting other metadata formats
+  * OAI-PMH interface, for harvesting machine-readable metadata
+  * Interfaces that are configured to be useable by assistive technologies
+* **Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources, and to express the relationships between resources in the repository, in a machine-readable way. Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML.
+* **Configure the repository to use signposting.org:** ==need a page for this==
 
 
 
