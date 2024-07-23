@@ -1,6 +1,6 @@
 
-- [[Home]]
-- [[Toolkit]]
+- [Home](Home)
+- [Toolkit](Toolkit)
     - [Free and Easy Discoverability and Access](Free-and-Easy-Discoverability-and-Access)
     - [Clear Use Guidance](Clear-Use-Guidance)
     - [Unique Persistent Identifiers](Unique-Persistent-Identifiers)
