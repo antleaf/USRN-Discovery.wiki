@@ -6,7 +6,7 @@ Metadata for the resource is recorded in a standard, interoperable, non-propriet
 
 The repository assigns a CC0 public domain license to all metadata for resources in the repository.
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 

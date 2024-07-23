@@ -4,7 +4,7 @@ The repository assigns each resource a unique persistent identifier (PID), such 
 
 The repository supports PIDs for entities related to the resources, such as authors (e.g., ORCID), funders (e.g., Funder Registry), and organizations (e.g., ROR).
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 

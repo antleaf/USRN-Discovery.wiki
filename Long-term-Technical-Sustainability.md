@@ -2,7 +2,7 @@
 
 The repository has a plan for long-term management and funding of its technical infrastructure.
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 

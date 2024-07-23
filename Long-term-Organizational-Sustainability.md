@@ -4,7 +4,7 @@ The repository has publicly available policies that outline the plan for its lon
 
 The host organization funds staff to support the repository and its users and publicly provides contact information for at least one individual charged with assisting users and the explicit responsibility of managing the repository services.
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 

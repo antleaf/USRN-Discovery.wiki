@@ -4,7 +4,7 @@ The repository has documented measures in place to meet well established cyberse
 
 The repository has an emergency response plan in case of natural disaster, cyber attacks, etc.
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 

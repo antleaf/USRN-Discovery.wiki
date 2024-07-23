@@ -6,7 +6,12 @@ The repository’s content should be discoverable both within the repository (i.
 
 The repository supports access to its content for persons with disabilities and adheres to current web accessibility standards. Provide an accessibility statement describing efforts to increase accessibility of the platform/content and how to seek help if an accessible version of a digital publication is not available.
 
-## Adoption Strategies
+## USRN Adoption Strategies
+
+Open-access to resources is a core feature of USRN repositories. This implies that resources are *freely* and *easily* discovered and accessed. There are several aspects to this:
+
+1. **Network access:** All modern repository systems are Web-based, so access to repository resources from the wider internet should be straightforward. It should be possible to access repository resources, in most cases, without needing to establish particular credentials or authorisation. Resources should be able to be accessed by human users and machines alike (which is normally the case with Web systems)
+2. 
 
 
 

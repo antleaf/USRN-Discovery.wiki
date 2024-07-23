@@ -4,7 +4,7 @@ The repository provides or facilitates expert curation and quality assurance to 
 
 The repository provides documentation of what curation and quality assurance processes are applied to repository contents.
 
-## Adoption Strategies
+## USRN Adoption Strategies
 
 
 
