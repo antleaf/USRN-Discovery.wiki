@@ -12,7 +12,7 @@
 hello
 </div>
 <ul style="font-size: 1.5em">
-  <li>Top level page
+  <li style="font-size: 1.5em">Top level page
     <ul>
       <li>Sub-page</li>
       <li>Sub-page two</li>
