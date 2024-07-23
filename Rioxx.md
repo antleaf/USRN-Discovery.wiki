@@ -24,6 +24,12 @@ With this structure, the main Rioxx record can include references to multiple, r
 - supporting datasets
 - etc...
 
+For example, if a remote service (e.g. an indexer, aggregator etc.) has a machine-readable Rioxx record, then it can **automatically** resolve the following:
+
+- how to access the primary resource(s) of interest - e.g. for a pre-print repository this would often be a PDF
+- how to access directly related/supplementary resources - e.g. for a pre-print this might be a related data-set or some software source-code
+- how to access other related resources - e.g. for a pre-print this might be a published version of the same paper
+
 Rioxx also makes more use of PIDs, which are used in Rioxx metadata properties wherever possible and appropriate.
 
 ### Providing evidence of open-access policy compliance to funders
