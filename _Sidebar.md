@@ -8,14 +8,3 @@
     - [Broad and Measured Reuse](Broad-and-Measured-Reuse)
     - [Common Format](Common-Format)
 
-<div style="font-size: 1.5em">
-hello
-</div>
-<ul style="font-size: 1.5em">
-  <li style="font-size: 1.5em">Top level page
-    <ul>
-      <li style="font-size: 1.5em">Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
