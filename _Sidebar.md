@@ -11,7 +11,7 @@
 <div style="font-size: 1.5em">
 hello
 </div>
-<ul>
+<ul style="font-size: 1.5em">
   <li>Top level page
     <ul>
       <li>Sub-page</li>
