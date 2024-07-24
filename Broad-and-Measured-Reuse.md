@@ -10,6 +10,10 @@ The repository offers an API to facilitate machine action and bulk sharing.
 
 
 
+## Check your repository in the CORE Dashboard
+<mark>needs content from CORE team</mark>
+
+
 ## Related characteristics from the COAR Community Framework
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*

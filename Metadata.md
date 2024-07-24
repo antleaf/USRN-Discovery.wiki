@@ -18,6 +18,10 @@ Rioxx makes use of properties from the  [DCMI Metadata Terms](https://www.dublin
 
 Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
 
+## Check your repository in the CORE Dashboard
+<mark>needs content from CORE team</mark>
+
+
 ## Related characteristics from the COAR Community Framework
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*

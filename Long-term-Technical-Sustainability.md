@@ -2,9 +2,6 @@
 
 The repository has a plan for long-term management and funding of its technical infrastructure.
 
-## USRN Adoption Strategies
-
-
 
 ## Related characteristics from the COAR Community Framework
 

@@ -15,9 +15,13 @@ Persistent Identifiers, known as PIDs, are increasingly understood to be importa
 - **identifying affiliations (research organisations):** The [Research Organization Registry (ROR)](https://ror.org) includes IDs for more than 110,000 research organisations and is a very good choice when needing to identify an organisation - for example in metadata expressing the affiliations of researchers. 
 - **identifying funders:** [RORs](https://ror.org) can also be used to identify many funders. An alternative is CrossRef's [Open Funder Registry](https://www.crossref.org/services/funder-registry/).
 
-All of the PID schemes outlined above can be expressed using an HTTP form.
+All of the PID schemes outlined above can be expressed using as HTTP URIs.
 
 **Use the Rioxx metadata format:** [Rioxx](Rioxx) provides metadata properties expressly designed to use PIDs wherever possible, covering the persistent identification of resources, authors/contributors, affiliations, funders, projects IDs etc. 
+
+## Check your repository in the CORE Dashboard
+<mark>needs content from CORE team</mark>
+
 
 ## Related characteristics from the COAR Community Framework
 

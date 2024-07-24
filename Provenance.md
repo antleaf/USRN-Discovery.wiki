@@ -2,9 +2,6 @@
 
 The repository has mechanisms in place to record the origin, provenance, version control, and any other modifications to submitted digital objects and their associated metadata.
 
-## USRN Adoption Strategies
-
-
 
 ## Related characteristics from the COAR Community Framework
 

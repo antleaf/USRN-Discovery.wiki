@@ -4,9 +4,6 @@ The repository has a plan in place to ensure the long-term management and preser
 
 The repository records basic preservation metadata including provenance, date of upload, and file format.
 
-## USRN Adoption Strategies
-
-
 
 ## Related characteristics from the COAR Community Framework
 

@@ -12,6 +12,10 @@ Rioxx has been designed to work immediately in an OAI-PMH context, with extensiv
 
 **Use the COAR vocabulary for *access rights*:** The [COAR vocabulary for access rights](Controlled-Vocabularies) defines a very simple controlled vocabulary of only four terms: *embargoed access*, *metadata only access*, *open access*, *restricted access*. Rioxx provides a property - *access_rights* -which is constrained to use the canonical URI of one of these terms from this vocabulary. This ensures that this important statement about the resource in the repository is expressed in a widely understood, interoperable and machine-readable way.
 
+## Check your repository in the CORE Dashboard
+<mark>needs content from CORE team</mark>
+
+
 ## Related characteristics from the COAR Community Framework
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*
