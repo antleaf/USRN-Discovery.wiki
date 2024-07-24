@@ -10,15 +10,21 @@ The repository supports access to its content for persons with disabilities and 
 
 Open-access to resources is a core feature of USRN repositories. This implies that resources are *freely* and *easily* discovered and accessed.
 
-* **Use established, purpose-built, open-source repository software:** By using one of the established repository platforms you can quickly ensure that many of these desirable characteristics are satisfied - either immediately, or with a little configuration. Some features which are generally available in established repository software:
-  * Ability to be hosted on the Web, ensuring that access (by human users and software processes) to repository resources from the wider internet is straightforward.
-  * Search and "browsing" interfaces for human users
-  * Management of, and access to, metadata records (both human and machine-readable) for resources. At a minimum, any repository system will support basic Dublin Core metadata, but the great majority will be extensible and capable of supporting other metadata formats
-  * OAI-PMH interface, for harvesting machine-readable metadata
-  * Interfaces that are configured to be useable by assistive technologies
-* **Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources, and to express the relationships between resources in the repository, in a machine-readable way. Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML.
-* **Use the standard COAR vocabularies in your metadata:** Metadata becomes more interoperable when standard vocabularies are used. COAR maintains an important set of controlled vocabularies, developed specifically for use in open-access repositories. See the [Controlled Vocabularies](Controlled-Vocabularies) page for more information about these.
-* **Configure the repository to use signposting.org:** <mark>need a page for this</mark>
+**Use established, purpose-built, open-source repository software:** By using one of the established repository platforms you can quickly ensure that many of these desirable characteristics are satisfied - either immediately, or with a little configuration. Some features which are generally available in established repository software:
+
+* Ability to be hosted on the Web, ensuring that access (by human users and software processes) to repository resources from the wider internet is straightforward.
+* Search and "browsing" interfaces for human users
+* Management of, and access to, metadata records (both human and machine-readable) for resources. At a minimum, any repository system will support basic Dublin Core metadata, but the great majority will be extensible and capable of supporting other metadata formats
+* OAI-PMH interface, for harvesting machine-readable metadata
+* Interfaces that are configured to be useable by assistive technologies
+
+**Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources, and to express the relationships between resources in the repository, in a machine-readable way.
+
+Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
+
+**Use the standard COAR vocabularies in your metadata:** Metadata becomes more interoperable when standard vocabularies are used. COAR maintains an important set of controlled vocabularies, developed specifically for use in open-access repositories. See the [Controlled Vocabularies](Controlled-Vocabularies) page for more information about these.
+
+**Configure the repository to use signposting.org:** <mark>need a page for this</mark>
 
 
 ## Related characteristics from the COAR Community Framework

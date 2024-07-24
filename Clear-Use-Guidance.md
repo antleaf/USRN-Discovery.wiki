@@ -4,7 +4,11 @@ The repository ensures metadata records for resources include licensing informat
 
 ## USRN Adoption Strategies
 
+As the funding agencies publish their policy responses to the *Nelson Memo*, requirements for particular licenses may emerge. However, regardless of any particular licensing requirements, the principle requirement for clear licensing of open-access resources in repositories is certain.
 
+**Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to clearly express a license for a specific resource within the repository (most other metadata formats commonly used in repositories do not allow this level of granular expression, instead making some imprecise expression of usage rights in the metadata record). Rioxx provides a way to attach a specific license (identified with a URL) to each resource being described in a Rioxx record (so this might include, for example, a publication and an associated dataset, each separately and explicitly licensed for use).
+
+Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
 
 ## Related characteristics from the COAR Community Framework
 
