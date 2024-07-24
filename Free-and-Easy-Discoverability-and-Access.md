@@ -38,6 +38,8 @@ Rioxx has been designed to work immediately in an OAI-PMH context, with extensiv
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 
+- [Rioxx](Rioxx)
 - [Controlled Vocabularies](Controlled-Vocabularies)
+

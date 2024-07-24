@@ -18,5 +18,5 @@ The repository records basic preservation metadata including provenance, date of
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

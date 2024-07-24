@@ -17,5 +17,5 @@ The repository supports authentication of its contributors. The repository has t
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

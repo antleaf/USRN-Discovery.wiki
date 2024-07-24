@@ -17,5 +17,5 @@ The repository has a plan for long-term management and funding of its technical 
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

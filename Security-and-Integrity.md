@@ -19,5 +19,5 @@ The repository has an emergency response plan in case of natural disaster, cyber
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

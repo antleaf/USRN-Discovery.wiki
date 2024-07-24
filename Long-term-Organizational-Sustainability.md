@@ -20,5 +20,5 @@ The host organization funds staff to support the repository and its users and pu
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

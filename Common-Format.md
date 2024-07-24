@@ -18,5 +18,5 @@ The repository allows resources and metadata to be accessed, downloaded, or expo
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

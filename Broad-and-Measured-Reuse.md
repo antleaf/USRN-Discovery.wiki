@@ -22,5 +22,5 @@ The repository offers an API to facilitate machine action and bulk sharing.
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

@@ -20,5 +20,5 @@ The repository provides documentation of what curation and quality assurance pro
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

@@ -17,5 +17,5 @@ The repository has mechanisms in place to record the origin, provenance, version
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 

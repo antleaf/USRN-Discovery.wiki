@@ -20,5 +20,5 @@ The repository supports PIDs for entities related to the resources, such as auth
 
 
 
-## Other Useful Resources
+## Relevant Resources in this Toolkit
 
