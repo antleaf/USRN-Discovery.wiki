@@ -20,17 +20,24 @@ Open-access to resources is a core feature of USRN repositories. This implies th
 
 The [Data providers guidelines](https://core.ac.uk/documentation/data-providers-guide#guideline) provide additional details on how to configure and test your repository software.
 
-**Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources, and to express the relationships between resources in the repository, in a machine-readable way.
+**Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources and to express the relationships between resources in the repository, in a machine-readable way.
 
-Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
+Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-readable format (e.g. JSON).
+
+Using Rioxx, enables aggregators, such as CORE to access and make your content more discoverable to the world. The [Data providers guidelines](https://core.ac.uk/documentation/data-providers-guide#meta-configuration) provide you tips for implementing the metadata profile and you can validate your implementation and get additional recommendations by accessing the [Dashboard](https://dashboard.core.ac.uk).
 
 **Use the standard COAR vocabularies in your metadata:** Metadata becomes more interoperable when standard vocabularies are used. COAR maintains an important set of controlled vocabularies, developed specifically for use in open-access repositories. See the [Controlled Vocabularies](Controlled-Vocabularies) page for more information about these.
 
-**Configure the repository to use signposting.org:** <mark>need a page for this</mark>
+**Configure the repository to use signposting.org:** 
+Pages that host scholarly articles are designed with human viewers in mind, those pages are not optimised for use by machine agents that navigate the scholarly web. Signposting caters to machine agents by providing metadata, links to documents and more, in a standards-based way, using [Typed Links](https://www.iana.org/assignments/link-relations/link-relations.xhtml) as a means to clarify patterns that occur repeatedly in scholarly portals.
+<mark>need a page for the implementation of this</mark>
 
 
 ## Check your repository in the CORE Dashboard
-<mark>needs content from CORE team</mark>
+In the [CORE Repository Dashboard](https://dashboard.core.ac.uk) you can access the USRN Desirable Characteristic report that will help you check at a glance the status of your repository, spot any issues and have recommendations on how to fix them. 
+
+
+![The USRN Dashboard report](https://i.imgur.com/vChnifb.png)
 
 
 ## Related characteristics from the COAR Community Framework
