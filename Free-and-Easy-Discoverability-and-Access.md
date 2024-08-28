@@ -18,6 +18,8 @@ Open-access to resources is a core feature of USRN repositories. This implies th
 * OAI-PMH interface, for harvesting machine-readable metadata
 * Interfaces that are configured to be useable by assistive technologies
 
+The [Data providers guidelines](https://core.ac.uk/documentation/data-providers-guide#guideline) provide additional details on how to configure and test your repository software.
+
 **Use the Rioxx metadata format:** [Rioxx](Rioxx) provides a number of benefits. Most relevant in this context is its ability to both describe resources, and to express the relationships between resources in the repository, in a machine-readable way.
 
 Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
