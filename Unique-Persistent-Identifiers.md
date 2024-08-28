@@ -20,8 +20,9 @@ All of the PID schemes outlined above can be expressed using as HTTP URIs.
 **Use the Rioxx metadata format:** [Rioxx](Rioxx) provides metadata properties expressly designed to use PIDs wherever possible, covering the persistent identification of resources, authors/contributors, affiliations, funders, projects IDs etc. 
 
 ## Check your repository in the CORE Dashboard
-<mark>needs content from CORE team</mark>
+The USRN Desirable Characteristics report in the CORE Dashboard offers a measure of the usage of persistent identifiers supported by the repository. At the moment DOIs and RORs are supported but the support for further identifiers will come soon together with enrichment and monitoring tools. 
 
+![Desirable Characteristics in the CORE Dashboard. PID section](https://i.imgur.com/oa2z6wL.png)
 
 ## Related characteristics from the COAR Community Framework
 
