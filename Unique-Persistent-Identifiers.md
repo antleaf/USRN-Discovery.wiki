@@ -34,9 +34,9 @@ The [USRN Desirable Characteristics report in the CORE Dashboard](https://dashbo
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*
 
-| Objective          | **Essential Characteristics**                                | Desired Characteristics                                      |
-| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1. Discoverability | 1.3 In cases where the resource has been withdrawn, the repository provides a tombstone page and the metadata record remains publicly available<br />1.4 The repository assigns persistent identifiers (PIDs) that point to the landing page of the resource | 1.9 The repository facilitates linking in the metadata record between related contents such as preprints, published articles, data, and software (e.g. including PIDs for related resources held elsewhere)<br />1.10 The repository supports PIDs for authors, funders, institutions, funding programmes and grants, and other relevant entities |
+| **Essential Characteristics**                                | Desired Characteristics                                      |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 1.3 In cases where the resource has been withdrawn, the repository provides a tombstone page and the metadata record remains publicly available<br />1.4 The repository assigns persistent identifiers (PIDs) that point to the landing page of the resource | 1.9 The repository facilitates linking in the metadata record between related contents such as preprints, published articles, data, and software (e.g. including PIDs for related resources held elsewhere)<br />1.10 The repository supports PIDs for authors, funders, institutions, funding programmes and grants, and other relevant entities |
 
 
 

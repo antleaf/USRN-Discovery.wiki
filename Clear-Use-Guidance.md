@@ -23,9 +23,9 @@ The CORE Dashboard USRN Desirable Characteristics report allows you to see how m
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*
 
-| Objective | **Essential Characteristics**                                | Desired Characteristics                                      |
-| --------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 3. Reuse  | 3.1 The repository includes licensing information in the metadata record which stipulates reuse conditions for the resource | 3.6 The repository provides terms of use for the resources that do not have a standard reuse license, including any reuse terms agreed to at the time of deposit |
+| **Essential Characteristics**                                | Desired Characteristics                                      |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 3.1 The repository includes licensing information in the metadata record which stipulates reuse conditions for the resource | 3.6 The repository provides terms of use for the resources that do not have a standard reuse license, including any reuse terms agreed to at the time of deposit |
 
 
 

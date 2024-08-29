@@ -44,10 +44,10 @@ In the [CORE Repository Dashboard](https://dashboard.core.ac.uk) you can access 
 
 *From the [COAR Community Framework for Good Practices in Repositories](https://doi.org/10.5281/zenodo.7108101)*
 
-| Objective          | **Essential Characteristics**                                | Desired Characteristics                                      |
-| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1. Discoverability | 1.1 The repository enables users to apply basic Dublin Core metadata to its records, as well as more granular elements (e.g. to support multilingualism, FAIR-compliance, discipline-based, and regional metadata schemas)<br />1.2 The repository supports harvesting of metadata using OAI-PMH<br />1.5 The repository offers a search facility<br />1.6 The metadata in the repository are indexed by external academic discovery services and aggregators<br />1.8 The metadata in the repository are available in human-readable and machine-readable formats | 2.9 The repository adheres to the most recent version of the W3C Web Content Accessibility Guidelines |
-| 2. Access          | 2.1 The resources in the repository are available at no cost to the user<br />2.3 The repository supports access to its documentation and metadata for persons with disabilities. |                                                              |
+| **Essential Characteristics**                                | Desired Characteristics                                      |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 1.1 The repository enables users to apply basic Dublin Core metadata to its records, as well as more granular elements (e.g. to support multilingualism, FAIR-compliance, discipline-based, and regional metadata schemas)<br />1.2 The repository supports harvesting of metadata using OAI-PMH<br />1.5 The repository offers a search facility<br />1.6 The metadata in the repository are indexed by external academic discovery services and aggregators<br />1.8 The metadata in the repository are available in human-readable and machine-readable formats | 2.9 The repository adheres to the most recent version of the W3C Web Content Accessibility Guidelines |
+| 2.1 The resources in the repository are available at no cost to the user<br />2.3 The repository supports access to its documentation and metadata for persons with disabilities. |                                                              |
 
 
 
