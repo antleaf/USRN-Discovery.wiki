@@ -28,7 +28,7 @@ The *de facto* standard for reporting usage metrics in the general area of publi
 
 > IRUS (Institutional Repository Usage Statistics) is a standards-based statistics service that enables participating institutions to share and compare information about usage of items in their institutional and research data repositories.
 
- [IRUS-US](https://irus.jisc.ac.uk/r5/us/) is an instance of IRUS dedicated to repositories in the United States.
+ [IRUS-US](https://irus.jisc.ac.uk/r5/us/) is an instance of IRUS dedicated to repositories in the United States.
 
 ## Check your repository in the CORE Dashboard
 <mark>needs content from CORE team</mark>
@@ -40,9 +40,7 @@ The *de facto* standard for reporting usage metrics in the general area of publi
 
 | **Essential Characteristics**                                | Desired Characteristics                                      |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1.8 The metadata in the repository are available in human-readable and machine-readable formats | 1.14 The metadata in the repository are available for download in a standard bibliographic format at no cost to the user |
-|                                                              | 3.2 The landing pages in the repository include metadata required for citation of the resources and are in machine-readable format<br />3.3 The repository adopts Signposting to support machine access to the resources |
-|                                                              | 8.4 The repository collects and shares usage information using a standard methodology (e.g. number of views, downloads) |
+| 1.8 The metadata in the repository are available in human-readable and machine-readable formats | 1.14 The metadata in the repository are available for download in a standard bibliographic format at no cost to the user<br/>3.2 The landing pages in the repository include metadata required for citation of the resources and are in machine-readable format<br />3.3 The repository adopts Signposting to support machine access to the resources<br/>8.4 The repository collects and shares usage information using a standard methodology (e.g. number of views, downloads) |
 
 
 
