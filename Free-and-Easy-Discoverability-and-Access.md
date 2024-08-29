@@ -30,7 +30,6 @@ Using Rioxx, enables aggregators, such as CORE to access and make your content m
 
 **Configure the repository to use signposting.org:** 
 Pages that host scholarly articles are designed with human viewers in mind, those pages are not optimised for use by machine agents that navigate the scholarly web. Signposting caters to machine agents by providing metadata, links to documents and more, in a standards-based way, using [Typed Links](https://www.iana.org/assignments/link-relations/link-relations.xhtml) as a means to clarify patterns that occur repeatedly in scholarly portals.
-<mark>need a page for the implementation of this</mark>
 
 
 ## Check your repository in the CORE Dashboard
