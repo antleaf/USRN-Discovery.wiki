@@ -4,9 +4,26 @@ The repository allows resources and metadata to be accessed, downloaded, or expo
 
 ## USRN Adoption Strategies
 
+### Adopt widely used, non-proprietary formats for repository *content*
 
+The USRN Discovery project does not recommend any particular format(s) for content, as the needs of the users of a particular repository cannot be known in advance. Having said this, repositories generally already use well-known formats for most of their content. In the case of publications, the most commonly used formats are PDF or MS Word. While MS Word is a proprietary format, support for it is almost ubiquitous.
+
+### Adopt widely used, non-proprietary formats for repository *metadata*
+
+There are two aspects when considering 'formats' for metadata.
+
+#### Serialisation format
+
+The first aspect is the *serialisation* format, which is most easily understood as the "file" format (although metadata is not necessarily conveyed in files). The most commonly used serialisation format for metadata in repositories is XML. This is because the OAI-PMH protocol requires that metadata is made harvestable in this format. Some repositories also make metadata available in some other, common formats including JSON and various types of RDF.
+
+#### Metadata format
+
+The second aspect is most easily understood as the *schema* used by the metadata. This dictates the *syntax* used in metadata records. Perhaps confusingly, OAI-PMH refers to this as the metadata format.
+
+There are many available metadata formats. The USRN Discovery project particularly recommends [Rioxx](https://github.com/antleaf/USRN-Discovery/wiki/Rioxx) as a well supported and open standard.
 
 ## Check your repository in the CORE Dashboard
+
 <mark>needs content from CORE team</mark>
 
 
