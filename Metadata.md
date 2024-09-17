@@ -19,6 +19,15 @@ Rioxx makes use of properties from the  [DCMI Metadata Terms](https://www.dublin
 Rioxx has been designed to work immediately in an OAI-PMH context, with extensive documentation and examples showing how to serialise it in XML. However, Rioxx is by no means limited to this and can be serialised in any appropriate machine-redable format (e.g. JSON).
 
 ## Check your repository in the CORE Dashboard
+
+CORE supports and promotess the use of the RIOXXv2 and RIOXXv3 metadata standard. In the Dashboard using the Metadata validator you can visualise and validate your repository implementation and find recommendations on how to improve your metadata representation.
+
+![CORE Dashboard metadata Validation results](https://i.imgur.com/ceDETbP.png)
+
+
+
+
+
 <mark>needs content from CORE team</mark>
 
 
