@@ -24,7 +24,11 @@ CORE supports and promotess the use of the RIOXXv2 and RIOXXv3 metadata standard
 
 ![CORE Dashboard metadata Validation results](https://i.imgur.com/ceDETbP.png)
 
-In the USRN Desirable Characteristics report tab, you can see at a glance if your repository supports richly described metadata.
+In the USRN Desirable Characteristics report tab, you can see at a glance if your repository supports various technologies that enhance metadata discovery. In particular, the report enables to recognise the repository use of:
+
+- COAR vocabularies
+- FAIR signposting
+- Embargo records
 
 ![CORE Dashboard USRN Desirable Characteristics report, metadata section](https://i.imgur.com/HUcqsWg.png)
 
