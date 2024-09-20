@@ -31,7 +31,9 @@ The *de facto* standard for reporting usage metrics in the general area of publi
  [IRUS-US](https://irus.jisc.ac.uk/r5/us/) is an instance of IRUS dedicated to repositories in the United States.
 
 ## Check your repository in the CORE Dashboard
-<mark>needs content from CORE team</mark>
+CORE collects and displays usage statistics based on IRUS. In the Desirable Characteristics report you can see aggregated characteristics and check if the data is stored correctly.
+
+![CORE Desirable Characteristics report](https://i.imgur.com/QtKLuuI.png)
 
 
 ## Related characteristics from the COAR Community Framework
