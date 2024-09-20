@@ -24,8 +24,9 @@ There are many available metadata formats. The USRN Discovery project particular
 
 ## Check your repository in the CORE Dashboard
 
-<mark>needs content from CORE team</mark>
+In the CORE Dashboard Desirable Characteristics report you can check at a glance if you are exposing common metadata formats correctly.
 
+![CORE Desirable Characteristics report](https://i.imgur.com/aVgA80B.png)
 
 ## Related characteristics from the COAR Community Framework
 
