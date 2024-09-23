@@ -8,8 +8,11 @@
     - [Metadata](Metadata)
     - [Broad and Measured Reuse](Broad-and-Measured-Reuse)
     - [Common Format](Common-Format)
-- **Toolkit supporting resources**
+- **Resources supporting the Toolkit**
     - [Rioxx metadata format](Rioxx)
     - [Controlled Vocabularies](Controlled-Vocabularies)
+- **Providing feedback on the Toolkit**
+
+    - [Feedback](Feedback)
 - **USRN Discovery Project**
     - [USRN Discovery: Participating repositories](Participants)

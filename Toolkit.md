@@ -1,4 +1,6 @@
-This "toolkit" is designed to help repositories to adopt some of the "desirable characteristics" already identified by URSN (see [source documents](https://github.com/antleaf/USRN-Discovery/tree/main/Desirable-Characteristics-of-Repositories))
+This "toolkit" is designed to help repositories to adopt some of the "desirable characteristics" already identified by URSN (see [source documents](https://github.com/antleaf/USRN-Discovery/tree/main/Desirable-Characteristics-of-Repositories)).
+
+You can provide feedback on, or report an issue with, this Toolkit, by [creating a GitHub issue](https://github.com/antleaf/USRN-Discovery/issues/new).
 
 ### Desirable characteristics
 
