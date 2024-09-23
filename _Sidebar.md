@@ -12,7 +12,6 @@
     - [Rioxx metadata format](Rioxx)
     - [Controlled Vocabularies](Controlled-Vocabularies)
 - **Providing feedback on the Toolkit**
-
     - [Feedback](Feedback)
 - **USRN Discovery Project**
     - [USRN Discovery: Participating repositories](Participants)
