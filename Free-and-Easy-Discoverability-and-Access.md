@@ -54,3 +54,6 @@ In the [CORE Repository Dashboard](https://dashboard.core.ac.uk) you can access 
 - [Rioxx](Rioxx)
 - [Controlled Vocabularies](Controlled-Vocabularies)
 
+## External Resources
+
+- [signposting.org](https://signposting.org)
